@@ -56,4 +56,4 @@ Vite uses a relative asset base (`./`), so the build works at both a repository 
 
 The app has no component library or animation dependencies. Google Fonts enhance typography when available; local system fonts provide a fallback.
 
-Created by Charles Pura.
+Created by [Charles Pura](https://charlespuraportfolio.vercel.app) · [GitHub](https://github.com/charlespura)
